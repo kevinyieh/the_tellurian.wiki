@@ -20,13 +20,13 @@ The Tellurian also pulls data from the [New York Times API](https://developer.ny
 - Frontend-lead: Becca Burten the BB
 - Flex: Donald Herndon the Young Gun
 
-# Days One-Two
+## Days One-Two
   - KY: Interactive map will center upon click and search bar in the Nav component
   - WL: Seeding country statistics database, including Schema/Model/Show Route and beginning News API implementation
   - BB: Set up splash page and Frontend User Auth
   - DH: Backend User Auth and implementing OAuth integration
   
-# Days Three-Four
+## Days Three-Four
   - KY: News API integration backend, fetching data for index
   - WL: News API integration backend, and db saving articles as users bookmark
   - BB: News API integration frontend Div components to show country stats and article index
