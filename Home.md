@@ -1,33 +1,55 @@
 # The Tellurian
 
 ## Background and Overview
-The Tellurian is an aggregate world news source where users can find and save breaking news stories from around the globe.
+The Tellurian, meaning 'inhabitant of the earth', is an aggregate world news source where users can find and save breaking news stories from around the globe. Users can:
+- Find a country using the search bar or selecting it on an interactive map
+- See the most recent headlines associated with a selected country, and navigate to the news source (NYT) for further reading.
+- See basic stats of a selected country, from languages spoken to currency to current population
+- Save articles to their profile for later 
+
+The Tellurian is primarily built with the MERN stack: MongoDB, Express, React, and Node.
 
 
 ## Functionality and MVP
-Logged in users will interface with an interactive globe, where they can select countries to view country statistics and breaking news stories as sourced from the NYT. They can then bookmark and access saved articles on their profile, or navigate to the news source for further reading. Countries with the most current breaking stories will be indicated visually, and a search bar will be available to aid users in locating countries of interest. 
-
+- Interactive globe will highlight selected country upon click and open two containers, one with basic country statistics and one with a headline index sourced from the NYT
+- Users can bookmark articles for later reading, browse through an article by expanding it within the container, or click through to the NYT article page
+- Real-time news sourcing through NYT API Key
+- Countries with the most current breaking stories will be indicated visually
+- Search bar available to aid users in locating countries of interest
 
 ## Technologies and Technical Challenges
 The Tellurian uses MongoDB, Mongoose, Express, React, Redux, Node.js, AMCharts, Axios.
-The Tellurian also pulls data from the [New York Times API](https://developer.nytimes.com/docs/articlesearch-product/1/overview) (Semantic & Articles) and the [World Bank API](https://data.worldbank.org/).
+The Tellurian pulls data from the [New York Times API](https://developer.nytimes.com/docs/articlesearch-product/1/overview) (Semantic & Articles) and the [World Bank API](https://data.worldbank.org/).
 
+Technical challenges include querying the NYT Articles API with a filter per country by implementing their Semantic API Key companion. We will use CCA2 country codes provided by both AM Charts maps and NYT response documents to match countries and display correct headlines.   
 
 
 ## Group Members and Work Breakdown
-- Team-lead: Kevin Yieh the Prodigy
-- Backend-lead: Wilson Li the List Element
-- Frontend-lead: Becca Burten the BB
-- Flex: Donald Herndon the Young Gun
+- Team-lead: Kevin Yieh
+- Backend-lead: Wilson Li
+- Frontend-lead: Becca Burten
+- Flex: Donald Herndon
 
-## Days One-Two
-  - KY: Interactive map will center upon click and search bar in the Nav component
-  - WL: Seeding country statistics database, including Schema/Model/Show Route and beginning News API implementation
-  - BB: Set up splash page and Frontend User Auth
-  - DH: Backend User Auth and implementing OAuth integration
+### October 5
+  - KY: Interactive map will center upon click and upon search in Nav component
+  - WL: Country statistics database properly seeds from World Bank, including Schema/Model/Show Route
+  - BB: Assemble and style splash page with Frontend User Auth components
+  - DH: Implement backend User Auth with OAuth integration, merging with frontend components
   
-## Days Three-Four
-  - KY: News API integration backend, fetching data for index
-  - WL: News API integration backend, and db saving articles as users bookmark
-  - BB: News API integration frontend Div components to show country stats and article index
-  - DH: Div styling and animation for splash
+### October 6
+  - KY: Interactive map will properly query NYT API, integrating animations for revealing Headlines Display and Stats Display
+  - WL: Assist in implementation of News API
+  - BB: Assemble and style splash Headlines Display and Stats Display components
+  - DH: 
+  
+### October 7
+  - KY: Continue integrating & testing NYT API, styling interactive map with country names
+  - WL: Setup backend routes for Users to bookmark Headlines
+  - BB: Continue work on Headlines Display and Stats Display components, begin User Profile to display their bookmarked Headlines
+  - DH: 
+
+### October 8
+  - KY: 
+  - WL: 
+  - BB: 
+  - DH: 
