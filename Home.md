@@ -5,7 +5,7 @@ The Tellurian, meaning 'inhabitant of the earth', is an aggregate world news sou
 - Find a country using the search bar or selecting it on an interactive map
 - See the most recent headlines associated with a selected country, and navigate to the news source (NYT) for further reading.
 - See basic stats of a selected country, from languages spoken to currency to current population
-- Save articles to their profile for later 
+- Save articles to their user profile for later 
 
 The Tellurian is primarily built with the MERN stack: MongoDB, Express, React, and Node.
 
@@ -34,22 +34,22 @@ Technical challenges include querying the NYT Articles API with a filter per cou
   - KY: Interactive map will center upon click and upon search in Nav component
   - WL: Country statistics database properly seeds from World Bank, including Schema/Model/Show Route
   - BB: Assemble and style splash page with Frontend User Auth components
-  - DH: Implement backend User Auth with OAuth integration, merging with frontend components
+  - DH: Implement backend User Auth with Demo user, merging with frontend components
   
 ### October 6
-  - KY: Interactive map will properly query NYT API, integrating animations for revealing Headlines Display and Stats Display
-  - WL: Assist in implementation of News API
-  - BB: Assemble and style splash Headlines Display and Stats Display components
-  - DH: 
+  - KY: Integrating News API with map & animations for revealing Headlines Display and Stats Display
+  - WL: Implementation of News API
+  - BB: Assemble and style splash Headlines Display component
+  - DH: Implement OAuth integration 
   
 ### October 7
   - KY: Continue integrating & testing NYT API, styling interactive map with country names
   - WL: Setup backend routes for Users to bookmark Headlines
-  - BB: Continue work on Headlines Display and Stats Display components, begin User Profile to display their bookmarked Headlines
-  - DH: 
+  - BB: Continue work on Headlines Display, begin User Profile to display their bookmarked Headlines
+  - DH: Assemble and style Stats Display component
 
 ### October 8
-  - KY: 
-  - WL: 
-  - BB: 
-  - DH: 
+  - KY: Deploying to Heroku & testing
+  - WL: Testing & seeding users
+  - BB: Finalize stylizing
+  - DH: Production ReadMe & AWS setup to integrate country flags
