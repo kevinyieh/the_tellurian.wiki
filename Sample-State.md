@@ -47,21 +47,21 @@
     articles: {
         "US":{
             [
-                1: {
+                {
                     headline: News headline here,
                     body: News body here,
                     date: 10/10/20
                     articleURL: https://NYTIMESURLHERE.com,
                     imageURL: https://NYTIMESIMAGEURLHERE.com
                 },
-                2: {
+                {
                     headline: News headline here,
                 body: News body here,
                     date: 10/10/20
                     articleURL: https://NYTIMESURLHERE.com,
                     imageURL: https://NYTIMESIMAGEURLHERE.com
                 },
-                3: {
+                {
                     headline: News headline here,
                     body: News body here,
                     date: 10/10/20
