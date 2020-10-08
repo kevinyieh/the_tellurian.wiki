@@ -4,7 +4,8 @@
 
     users: {
       id: 5f7c82cb04a36db714ae5dec,
-      email: demo@gmail.com
+      email: demo@gmail.com,
+      savedArticles: [3, 9]
     }
 
    countries: {
@@ -45,8 +46,7 @@
     }
    
     articles: {
-        "US":{
-            [
+        "US": [
                 {
                     headline: News headline here,
                     body: News body here,
@@ -70,6 +70,23 @@
                 }
             ]
         }
+
+      savedArticles: {
+          30sdfbjkerh#u7998*kdjbl: {
+                    headline: News headline here,
+                    body: News body here,
+                    date: 10/10/20
+                    articleURL: https://NYTIMESURLHERE.com,
+                    imageURL: https://NYTIMESIMAGEURLHERE.com
+          },
+          9ackj98*234lLU09behf$34: {
+                    headline: News headline here,
+                    body: News body here,
+                    date: 10/10/20
+                    articleURL: https://NYTIMESURLHERE.com,
+                    imageURL: https://NYTIMESIMAGEURLHERE.com
+          }
+      }
     }
     
     ui: {
