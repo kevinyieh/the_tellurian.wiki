@@ -91,7 +91,8 @@
       user: {
        iat: 23123adzdczsd,
        asd: sdasda2d22222,
-       id: 5f7c82cb04a36db714ae5dec
+       id: 5f7c82cb04a36db714ae5dec,
+       savedArticleIds: []
       {
     }
   }
