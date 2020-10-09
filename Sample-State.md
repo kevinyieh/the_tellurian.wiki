@@ -1,13 +1,6 @@
 ```
 {
   entities: {
-
-    users: {
-      id: 5f7c82cb04a36db714ae5dec,
-      email: demo@gmail.com,
-      savedArticles: [3, 9]
-    }
-
    countries: {
 
       US: {
